@@ -104,7 +104,7 @@ The system runs on three virtual machines:
 UAV-SOC-GitHub/
 ├── .gitignore
 ├── README.md
-├── Saim UAV SOC Report.docx              # full project report
+├── UAV-SOC-Report.pdf                    # full project report (PDF)
 ├── uav-soc-architecture.png              # logical architecture diagram
 ├── screenshots/                          # project screenshots used in this README
 ├── uav-detection/
@@ -338,7 +338,7 @@ sudo /var/ossec/bin/wazuh-analysisd -t
 
 ## Documentation
 
-The full project report with methodology, figures and analysis is in [`Saim UAV SOC Report.docx`](Saim%20UAV%20SOC%20Report.docx). Component details are in [`uav-detection/README.md`](uav-detection/README.md) and [`shuffle-soar/README.md`](shuffle-soar/README.md), and the DoS response workflow is in [`shuffle-soar/DoS-Response-Playbook.md`](shuffle-soar/DoS-Response-Playbook.md).
+The full project report with methodology, figures and analysis is in [`UAV-SOC-Report.pdf`](UAV-SOC-Report.pdf). Component details are in [`uav-detection/README.md`](uav-detection/README.md) and [`shuffle-soar/README.md`](shuffle-soar/README.md), and the DoS response workflow is in [`shuffle-soar/DoS-Response-Playbook.md`](shuffle-soar/DoS-Response-Playbook.md).
 
 ## References
 
