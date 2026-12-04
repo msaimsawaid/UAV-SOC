@@ -1,0 +1,38 @@
+<group name="uav_soc,">
+
+    <!-- UAV SOC DoS Detection -->
+    <rule id="100600" level="12">
+        <decoded_as>json</decoded_as>
+        <field name="detector">^DoS$</field>
+        <field name="severity">^HIGH$</field>
+        <description>UAV SOC: High-severity DoS attack detected. $(message)</description>
+        <group>uav_soc,dos,attack,</group>
+    </rule>
+
+    <!-- UAV SOC MITM Detection -->
+    <rule id="100601" level="12">
+        <decoded_as>json</decoded_as>
+        <field name="detector">^MITM$</field>
+        <field name="severity">^HIGH$</field>
+        <description>UAV SOC: High-severity MITM attack detected. $(message)</description>
+        <group>uav_soc,mitm,attack,</group>
+    </rule>
+
+    <!-- UAV SOC Injection Detection -->
+    <rule id="100602" level="12">
+        <decoded_as>json</decoded_as>
+        <field name="detector">^Injection$</field>
+        <field name="severity">^HIGH$</field>
+        <description>UAV SOC: High-severity command injection detected. $(message)</description>
+        <group>uav_soc,injection,attack,</group>
+    </rule>
+
+    <!-- UAV SOC Integration Test -->
+    <rule id="100603" level="5">
+        <decoded_as>json</decoded_as>
+        <field name="detector">^UAV_SOC_TEST$</field>
+        <description>UAV SOC: Integration test event received.</description>
+        <group>uav_soc,test,</group>
+    </rule>
+
+</group>

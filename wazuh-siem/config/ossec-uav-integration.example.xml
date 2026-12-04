@@ -1,0 +1,18 @@
+<!-- UAV SOC log collection -->
+<localfile>
+    <log_format>json</log_format>
+    <location>/home/saim/LogSourceCoverage/logs/coverage_monitor.log</location>
+</localfile>
+
+<localfile>
+    <log_format>json</log_format>
+    <location>/var/log/uav_soc_test.log</location>
+</localfile>
+
+<!-- Shuffle SOAR integration -->
+<integration>
+    <name>shuffle</name>
+    <hook_url>http://SHUFFLE_HOST:3001/api/v1/hooks/REPLACE_WITH_NEW_WEBHOOK_ID</hook_url>
+    <rule_id>100600,100601,100602,100603</rule_id>
+    <alert_format>json</alert_format>
+</integration>

@@ -1,0 +1,36 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Packet captures and datasets
+*.pcap
+*.pcapng
+*.cap
+
+# Logs and runtime data
+*.log
+*.jsonl
+*.db
+shuffle-database/
+shuffle-files/
+shuffle-apps/
+opensearch-data/
+
+# Generated outputs
+results/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
