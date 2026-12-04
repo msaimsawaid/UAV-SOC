@@ -20,6 +20,7 @@ A Final Year Project that builds a Security Operations Centre for monitoring and
 - [Module 3: Wazuh SIEM Integration](#module-3-wazuh-siem-integration)
 - [Module 4: Machine-Learning Detection](#module-4-machine-learning-detection)
 - [Module 5: SOAR with Shuffle and TheHive](#module-5-soar-with-shuffle-and-thehive)
+- [Screenshots](#screenshots)
 - [Results Summary](#results-summary)
 - [Limitations](#limitations)
 - [Usage](#usage)
@@ -105,6 +106,7 @@ UAV-SOC-GitHub/
 ├── README.md
 ├── Saim UAV SOC Report.docx              # full project report
 ├── uav-soc-architecture.png              # logical architecture diagram
+├── screenshots/                          # project screenshots used in this README
 ├── uav-detection/
 │   ├── requirements.txt
 │   ├── .gitignore
@@ -242,6 +244,36 @@ echo '{"detector":"DoS","severity":"HIGH","message":"UAV SOC DoS workflow verifi
 echo '{"detector":"MITM","severity":"HIGH","message":"UAV SOC MITM workflow verification","src_ip":"192.168.10.81"}' | sudo tee -a /var/log/uav_soc_test.log
 echo '{"detector":"Injection","severity":"HIGH","message":"UAV SOC Injection workflow verification","src_ip":"192.168.10.82"}' | sudo tee -a /var/log/uav_soc_test.log
 ```
+
+## Screenshots
+
+### UAV simulation and attack
+
+| PX4 SITL in QGroundControl | DoS test: QGroundControl reports *Comms Lost* |
+|---|---|
+| ![QGroundControl with the simulated UAV](screenshots/01-px4-qgroundcontrol.png) | ![Comms Lost during the DoS test](screenshots/02-dos-comms-lost.png) |
+
+### Detection engine and Wazuh SIEM
+
+| Unified SOC engine raising DoS alerts | Wazuh Threat Hunting: DoS alerts |
+|---|---|
+| ![Unified SOC engine DoS alerts](screenshots/03-unified-soc-engine-dos-alerts.png) | ![Wazuh DoS alert events](screenshots/04-wazuh-dos-alerts.png) |
+
+| Wazuh Threat Hunting: MITM alerts | Wazuh Threat Hunting: command-injection alerts |
+|---|---|
+| ![Wazuh MITM alert events](screenshots/05-wazuh-mitm-alerts.png) | ![Wazuh command-injection alert events](screenshots/06-wazuh-injection-alerts.png) |
+
+### Machine learning
+
+![Random Forest metrics and confusion matrix](screenshots/07-ml-confusion-matrix.png)
+
+### SOAR and case management
+
+| Shuffle workflow `UAV_Threat_Detection_Response` | TheHive cases created by Shuffle |
+|---|---|
+| ![Shuffle workflow](screenshots/08-shuffle-workflow.png) | ![TheHive case list](screenshots/09-thehive-cases.png) |
+
+![TheHive case detail with severity, TLP and PAP](screenshots/10-thehive-case-detail.png)
 
 ## Results Summary
 
